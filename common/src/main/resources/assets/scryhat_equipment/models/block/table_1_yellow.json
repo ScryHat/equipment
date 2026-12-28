@@ -1,0 +1,6 @@
+{
+  "parent": "scryhat_equipment:block/table_1_plain",
+  "textures": {
+    "wax": "scryhat_equipment:block/wax_yellow"
+  }
+}

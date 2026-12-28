@@ -1,0 +1,1092 @@
+{
+  "variants": {
+    "candle_color=plain,candles=1,facing=north": {
+      "model": "scryhat_equipment:block/table_1_plain",
+      "y": 0
+    },
+    "candle_color=plain,candles=1,facing=east": {
+      "model": "scryhat_equipment:block/table_1_plain",
+      "y": 90
+    },
+    "candle_color=plain,candles=1,facing=south": {
+      "model": "scryhat_equipment:block/table_1_plain",
+      "y": 180
+    },
+    "candle_color=plain,candles=1,facing=west": {
+      "model": "scryhat_equipment:block/table_1_plain",
+      "y": 270
+    },
+    "candle_color=white,candles=1,facing=north": {
+      "model": "scryhat_equipment:block/table_1_white",
+      "y": 0
+    },
+    "candle_color=white,candles=1,facing=east": {
+      "model": "scryhat_equipment:block/table_1_white",
+      "y": 90
+    },
+    "candle_color=white,candles=1,facing=south": {
+      "model": "scryhat_equipment:block/table_1_white",
+      "y": 180
+    },
+    "candle_color=white,candles=1,facing=west": {
+      "model": "scryhat_equipment:block/table_1_white",
+      "y": 270
+    },
+    "candle_color=orange,candles=1,facing=north": {
+      "model": "scryhat_equipment:block/table_1_orange",
+      "y": 0
+    },
+    "candle_color=orange,candles=1,facing=east": {
+      "model": "scryhat_equipment:block/table_1_orange",
+      "y": 90
+    },
+    "candle_color=orange,candles=1,facing=south": {
+      "model": "scryhat_equipment:block/table_1_orange",
+      "y": 180
+    },
+    "candle_color=orange,candles=1,facing=west": {
+      "model": "scryhat_equipment:block/table_1_orange",
+      "y": 270
+    },
+    "candle_color=magenta,candles=1,facing=north": {
+      "model": "scryhat_equipment:block/table_1_magenta",
+      "y": 0
+    },
+    "candle_color=magenta,candles=1,facing=east": {
+      "model": "scryhat_equipment:block/table_1_magenta",
+      "y": 90
+    },
+    "candle_color=magenta,candles=1,facing=south": {
+      "model": "scryhat_equipment:block/table_1_magenta",
+      "y": 180
+    },
+    "candle_color=magenta,candles=1,facing=west": {
+      "model": "scryhat_equipment:block/table_1_magenta",
+      "y": 270
+    },
+    "candle_color=light_blue,candles=1,facing=north": {
+      "model": "scryhat_equipment:block/table_1_light_blue",
+      "y": 0
+    },
+    "candle_color=light_blue,candles=1,facing=east": {
+      "model": "scryhat_equipment:block/table_1_light_blue",
+      "y": 90
+    },
+    "candle_color=light_blue,candles=1,facing=south": {
+      "model": "scryhat_equipment:block/table_1_light_blue",
+      "y": 180
+    },
+    "candle_color=light_blue,candles=1,facing=west": {
+      "model": "scryhat_equipment:block/table_1_light_blue",
+      "y": 270
+    },
+    "candle_color=yellow,candles=1,facing=north": {
+      "model": "scryhat_equipment:block/table_1_yellow",
+      "y": 0
+    },
+    "candle_color=yellow,candles=1,facing=east": {
+      "model": "scryhat_equipment:block/table_1_yellow",
+      "y": 90
+    },
+    "candle_color=yellow,candles=1,facing=south": {
+      "model": "scryhat_equipment:block/table_1_yellow",
+      "y": 180
+    },
+    "candle_color=yellow,candles=1,facing=west": {
+      "model": "scryhat_equipment:block/table_1_yellow",
+      "y": 270
+    },
+    "candle_color=lime,candles=1,facing=north": {
+      "model": "scryhat_equipment:block/table_1_lime",
+      "y": 0
+    },
+    "candle_color=lime,candles=1,facing=east": {
+      "model": "scryhat_equipment:block/table_1_lime",
+      "y": 90
+    },
+    "candle_color=lime,candles=1,facing=south": {
+      "model": "scryhat_equipment:block/table_1_lime",
+      "y": 180
+    },
+    "candle_color=lime,candles=1,facing=west": {
+      "model": "scryhat_equipment:block/table_1_lime",
+      "y": 270
+    },
+    "candle_color=pink,candles=1,facing=north": {
+      "model": "scryhat_equipment:block/table_1_pink",
+      "y": 0
+    },
+    "candle_color=pink,candles=1,facing=east": {
+      "model": "scryhat_equipment:block/table_1_pink",
+      "y": 90
+    },
+    "candle_color=pink,candles=1,facing=south": {
+      "model": "scryhat_equipment:block/table_1_pink",
+      "y": 180
+    },
+    "candle_color=pink,candles=1,facing=west": {
+      "model": "scryhat_equipment:block/table_1_pink",
+      "y": 270
+    },
+    "candle_color=gray,candles=1,facing=north": {
+      "model": "scryhat_equipment:block/table_1_gray",
+      "y": 0
+    },
+    "candle_color=gray,candles=1,facing=east": {
+      "model": "scryhat_equipment:block/table_1_gray",
+      "y": 90
+    },
+    "candle_color=gray,candles=1,facing=south": {
+      "model": "scryhat_equipment:block/table_1_gray",
+      "y": 180
+    },
+    "candle_color=gray,candles=1,facing=west": {
+      "model": "scryhat_equipment:block/table_1_gray",
+      "y": 270
+    },
+    "candle_color=light_gray,candles=1,facing=north": {
+      "model": "scryhat_equipment:block/table_1_light_gray",
+      "y": 0
+    },
+    "candle_color=light_gray,candles=1,facing=east": {
+      "model": "scryhat_equipment:block/table_1_light_gray",
+      "y": 90
+    },
+    "candle_color=light_gray,candles=1,facing=south": {
+      "model": "scryhat_equipment:block/table_1_light_gray",
+      "y": 180
+    },
+    "candle_color=light_gray,candles=1,facing=west": {
+      "model": "scryhat_equipment:block/table_1_light_gray",
+      "y": 270
+    },
+    "candle_color=cyan,candles=1,facing=north": {
+      "model": "scryhat_equipment:block/table_1_cyan",
+      "y": 0
+    },
+    "candle_color=cyan,candles=1,facing=east": {
+      "model": "scryhat_equipment:block/table_1_cyan",
+      "y": 90
+    },
+    "candle_color=cyan,candles=1,facing=south": {
+      "model": "scryhat_equipment:block/table_1_cyan",
+      "y": 180
+    },
+    "candle_color=cyan,candles=1,facing=west": {
+      "model": "scryhat_equipment:block/table_1_cyan",
+      "y": 270
+    },
+    "candle_color=purple,candles=1,facing=north": {
+      "model": "scryhat_equipment:block/table_1_purple",
+      "y": 0
+    },
+    "candle_color=purple,candles=1,facing=east": {
+      "model": "scryhat_equipment:block/table_1_purple",
+      "y": 90
+    },
+    "candle_color=purple,candles=1,facing=south": {
+      "model": "scryhat_equipment:block/table_1_purple",
+      "y": 180
+    },
+    "candle_color=purple,candles=1,facing=west": {
+      "model": "scryhat_equipment:block/table_1_purple",
+      "y": 270
+    },
+    "candle_color=blue,candles=1,facing=north": {
+      "model": "scryhat_equipment:block/table_1_blue",
+      "y": 0
+    },
+    "candle_color=blue,candles=1,facing=east": {
+      "model": "scryhat_equipment:block/table_1_blue",
+      "y": 90
+    },
+    "candle_color=blue,candles=1,facing=south": {
+      "model": "scryhat_equipment:block/table_1_blue",
+      "y": 180
+    },
+    "candle_color=blue,candles=1,facing=west": {
+      "model": "scryhat_equipment:block/table_1_blue",
+      "y": 270
+    },
+    "candle_color=brown,candles=1,facing=north": {
+      "model": "scryhat_equipment:block/table_1_brown",
+      "y": 0
+    },
+    "candle_color=brown,candles=1,facing=east": {
+      "model": "scryhat_equipment:block/table_1_brown",
+      "y": 90
+    },
+    "candle_color=brown,candles=1,facing=south": {
+      "model": "scryhat_equipment:block/table_1_brown",
+      "y": 180
+    },
+    "candle_color=brown,candles=1,facing=west": {
+      "model": "scryhat_equipment:block/table_1_brown",
+      "y": 270
+    },
+    "candle_color=green,candles=1,facing=north": {
+      "model": "scryhat_equipment:block/table_1_green",
+      "y": 0
+    },
+    "candle_color=green,candles=1,facing=east": {
+      "model": "scryhat_equipment:block/table_1_green",
+      "y": 90
+    },
+    "candle_color=green,candles=1,facing=south": {
+      "model": "scryhat_equipment:block/table_1_green",
+      "y": 180
+    },
+    "candle_color=green,candles=1,facing=west": {
+      "model": "scryhat_equipment:block/table_1_green",
+      "y": 270
+    },
+    "candle_color=red,candles=1,facing=north": {
+      "model": "scryhat_equipment:block/table_1_red",
+      "y": 0
+    },
+    "candle_color=red,candles=1,facing=east": {
+      "model": "scryhat_equipment:block/table_1_red",
+      "y": 90
+    },
+    "candle_color=red,candles=1,facing=south": {
+      "model": "scryhat_equipment:block/table_1_red",
+      "y": 180
+    },
+    "candle_color=red,candles=1,facing=west": {
+      "model": "scryhat_equipment:block/table_1_red",
+      "y": 270
+    },
+    "candle_color=black,candles=1,facing=north": {
+      "model": "scryhat_equipment:block/table_1_black",
+      "y": 0
+    },
+    "candle_color=black,candles=1,facing=east": {
+      "model": "scryhat_equipment:block/table_1_black",
+      "y": 90
+    },
+    "candle_color=black,candles=1,facing=south": {
+      "model": "scryhat_equipment:block/table_1_black",
+      "y": 180
+    },
+    "candle_color=black,candles=1,facing=west": {
+      "model": "scryhat_equipment:block/table_1_black",
+      "y": 270
+    },
+    "candle_color=plain,candles=2,facing=north": {
+      "model": "scryhat_equipment:block/table_2_plain",
+      "y": 0
+    },
+    "candle_color=plain,candles=2,facing=east": {
+      "model": "scryhat_equipment:block/table_2_plain",
+      "y": 90
+    },
+    "candle_color=plain,candles=2,facing=south": {
+      "model": "scryhat_equipment:block/table_2_plain",
+      "y": 180
+    },
+    "candle_color=plain,candles=2,facing=west": {
+      "model": "scryhat_equipment:block/table_2_plain",
+      "y": 270
+    },
+    "candle_color=white,candles=2,facing=north": {
+      "model": "scryhat_equipment:block/table_2_white",
+      "y": 0
+    },
+    "candle_color=white,candles=2,facing=east": {
+      "model": "scryhat_equipment:block/table_2_white",
+      "y": 90
+    },
+    "candle_color=white,candles=2,facing=south": {
+      "model": "scryhat_equipment:block/table_2_white",
+      "y": 180
+    },
+    "candle_color=white,candles=2,facing=west": {
+      "model": "scryhat_equipment:block/table_2_white",
+      "y": 270
+    },
+    "candle_color=orange,candles=2,facing=north": {
+      "model": "scryhat_equipment:block/table_2_orange",
+      "y": 0
+    },
+    "candle_color=orange,candles=2,facing=east": {
+      "model": "scryhat_equipment:block/table_2_orange",
+      "y": 90
+    },
+    "candle_color=orange,candles=2,facing=south": {
+      "model": "scryhat_equipment:block/table_2_orange",
+      "y": 180
+    },
+    "candle_color=orange,candles=2,facing=west": {
+      "model": "scryhat_equipment:block/table_2_orange",
+      "y": 270
+    },
+    "candle_color=magenta,candles=2,facing=north": {
+      "model": "scryhat_equipment:block/table_2_magenta",
+      "y": 0
+    },
+    "candle_color=magenta,candles=2,facing=east": {
+      "model": "scryhat_equipment:block/table_2_magenta",
+      "y": 90
+    },
+    "candle_color=magenta,candles=2,facing=south": {
+      "model": "scryhat_equipment:block/table_2_magenta",
+      "y": 180
+    },
+    "candle_color=magenta,candles=2,facing=west": {
+      "model": "scryhat_equipment:block/table_2_magenta",
+      "y": 270
+    },
+    "candle_color=light_blue,candles=2,facing=north": {
+      "model": "scryhat_equipment:block/table_2_light_blue",
+      "y": 0
+    },
+    "candle_color=light_blue,candles=2,facing=east": {
+      "model": "scryhat_equipment:block/table_2_light_blue",
+      "y": 90
+    },
+    "candle_color=light_blue,candles=2,facing=south": {
+      "model": "scryhat_equipment:block/table_2_light_blue",
+      "y": 180
+    },
+    "candle_color=light_blue,candles=2,facing=west": {
+      "model": "scryhat_equipment:block/table_2_light_blue",
+      "y": 270
+    },
+    "candle_color=yellow,candles=2,facing=north": {
+      "model": "scryhat_equipment:block/table_2_yellow",
+      "y": 0
+    },
+    "candle_color=yellow,candles=2,facing=east": {
+      "model": "scryhat_equipment:block/table_2_yellow",
+      "y": 90
+    },
+    "candle_color=yellow,candles=2,facing=south": {
+      "model": "scryhat_equipment:block/table_2_yellow",
+      "y": 180
+    },
+    "candle_color=yellow,candles=2,facing=west": {
+      "model": "scryhat_equipment:block/table_2_yellow",
+      "y": 270
+    },
+    "candle_color=lime,candles=2,facing=north": {
+      "model": "scryhat_equipment:block/table_2_lime",
+      "y": 0
+    },
+    "candle_color=lime,candles=2,facing=east": {
+      "model": "scryhat_equipment:block/table_2_lime",
+      "y": 90
+    },
+    "candle_color=lime,candles=2,facing=south": {
+      "model": "scryhat_equipment:block/table_2_lime",
+      "y": 180
+    },
+    "candle_color=lime,candles=2,facing=west": {
+      "model": "scryhat_equipment:block/table_2_lime",
+      "y": 270
+    },
+    "candle_color=pink,candles=2,facing=north": {
+      "model": "scryhat_equipment:block/table_2_pink",
+      "y": 0
+    },
+    "candle_color=pink,candles=2,facing=east": {
+      "model": "scryhat_equipment:block/table_2_pink",
+      "y": 90
+    },
+    "candle_color=pink,candles=2,facing=south": {
+      "model": "scryhat_equipment:block/table_2_pink",
+      "y": 180
+    },
+    "candle_color=pink,candles=2,facing=west": {
+      "model": "scryhat_equipment:block/table_2_pink",
+      "y": 270
+    },
+    "candle_color=gray,candles=2,facing=north": {
+      "model": "scryhat_equipment:block/table_2_gray",
+      "y": 0
+    },
+    "candle_color=gray,candles=2,facing=east": {
+      "model": "scryhat_equipment:block/table_2_gray",
+      "y": 90
+    },
+    "candle_color=gray,candles=2,facing=south": {
+      "model": "scryhat_equipment:block/table_2_gray",
+      "y": 180
+    },
+    "candle_color=gray,candles=2,facing=west": {
+      "model": "scryhat_equipment:block/table_2_gray",
+      "y": 270
+    },
+    "candle_color=light_gray,candles=2,facing=north": {
+      "model": "scryhat_equipment:block/table_2_light_gray",
+      "y": 0
+    },
+    "candle_color=light_gray,candles=2,facing=east": {
+      "model": "scryhat_equipment:block/table_2_light_gray",
+      "y": 90
+    },
+    "candle_color=light_gray,candles=2,facing=south": {
+      "model": "scryhat_equipment:block/table_2_light_gray",
+      "y": 180
+    },
+    "candle_color=light_gray,candles=2,facing=west": {
+      "model": "scryhat_equipment:block/table_2_light_gray",
+      "y": 270
+    },
+    "candle_color=cyan,candles=2,facing=north": {
+      "model": "scryhat_equipment:block/table_2_cyan",
+      "y": 0
+    },
+    "candle_color=cyan,candles=2,facing=east": {
+      "model": "scryhat_equipment:block/table_2_cyan",
+      "y": 90
+    },
+    "candle_color=cyan,candles=2,facing=south": {
+      "model": "scryhat_equipment:block/table_2_cyan",
+      "y": 180
+    },
+    "candle_color=cyan,candles=2,facing=west": {
+      "model": "scryhat_equipment:block/table_2_cyan",
+      "y": 270
+    },
+    "candle_color=purple,candles=2,facing=north": {
+      "model": "scryhat_equipment:block/table_2_purple",
+      "y": 0
+    },
+    "candle_color=purple,candles=2,facing=east": {
+      "model": "scryhat_equipment:block/table_2_purple",
+      "y": 90
+    },
+    "candle_color=purple,candles=2,facing=south": {
+      "model": "scryhat_equipment:block/table_2_purple",
+      "y": 180
+    },
+    "candle_color=purple,candles=2,facing=west": {
+      "model": "scryhat_equipment:block/table_2_purple",
+      "y": 270
+    },
+    "candle_color=blue,candles=2,facing=north": {
+      "model": "scryhat_equipment:block/table_2_blue",
+      "y": 0
+    },
+    "candle_color=blue,candles=2,facing=east": {
+      "model": "scryhat_equipment:block/table_2_blue",
+      "y": 90
+    },
+    "candle_color=blue,candles=2,facing=south": {
+      "model": "scryhat_equipment:block/table_2_blue",
+      "y": 180
+    },
+    "candle_color=blue,candles=2,facing=west": {
+      "model": "scryhat_equipment:block/table_2_blue",
+      "y": 270
+    },
+    "candle_color=brown,candles=2,facing=north": {
+      "model": "scryhat_equipment:block/table_2_brown",
+      "y": 0
+    },
+    "candle_color=brown,candles=2,facing=east": {
+      "model": "scryhat_equipment:block/table_2_brown",
+      "y": 90
+    },
+    "candle_color=brown,candles=2,facing=south": {
+      "model": "scryhat_equipment:block/table_2_brown",
+      "y": 180
+    },
+    "candle_color=brown,candles=2,facing=west": {
+      "model": "scryhat_equipment:block/table_2_brown",
+      "y": 270
+    },
+    "candle_color=green,candles=2,facing=north": {
+      "model": "scryhat_equipment:block/table_2_green",
+      "y": 0
+    },
+    "candle_color=green,candles=2,facing=east": {
+      "model": "scryhat_equipment:block/table_2_green",
+      "y": 90
+    },
+    "candle_color=green,candles=2,facing=south": {
+      "model": "scryhat_equipment:block/table_2_green",
+      "y": 180
+    },
+    "candle_color=green,candles=2,facing=west": {
+      "model": "scryhat_equipment:block/table_2_green",
+      "y": 270
+    },
+    "candle_color=red,candles=2,facing=north": {
+      "model": "scryhat_equipment:block/table_2_red",
+      "y": 0
+    },
+    "candle_color=red,candles=2,facing=east": {
+      "model": "scryhat_equipment:block/table_2_red",
+      "y": 90
+    },
+    "candle_color=red,candles=2,facing=south": {
+      "model": "scryhat_equipment:block/table_2_red",
+      "y": 180
+    },
+    "candle_color=red,candles=2,facing=west": {
+      "model": "scryhat_equipment:block/table_2_red",
+      "y": 270
+    },
+    "candle_color=black,candles=2,facing=north": {
+      "model": "scryhat_equipment:block/table_2_black",
+      "y": 0
+    },
+    "candle_color=black,candles=2,facing=east": {
+      "model": "scryhat_equipment:block/table_2_black",
+      "y": 90
+    },
+    "candle_color=black,candles=2,facing=south": {
+      "model": "scryhat_equipment:block/table_2_black",
+      "y": 180
+    },
+    "candle_color=black,candles=2,facing=west": {
+      "model": "scryhat_equipment:block/table_2_black",
+      "y": 270
+    },
+    "candle_color=plain,candles=3,facing=north": {
+      "model": "scryhat_equipment:block/table_3_plain",
+      "y": 0
+    },
+    "candle_color=plain,candles=3,facing=east": {
+      "model": "scryhat_equipment:block/table_3_plain",
+      "y": 90
+    },
+    "candle_color=plain,candles=3,facing=south": {
+      "model": "scryhat_equipment:block/table_3_plain",
+      "y": 180
+    },
+    "candle_color=plain,candles=3,facing=west": {
+      "model": "scryhat_equipment:block/table_3_plain",
+      "y": 270
+    },
+    "candle_color=white,candles=3,facing=north": {
+      "model": "scryhat_equipment:block/table_3_white",
+      "y": 0
+    },
+    "candle_color=white,candles=3,facing=east": {
+      "model": "scryhat_equipment:block/table_3_white",
+      "y": 90
+    },
+    "candle_color=white,candles=3,facing=south": {
+      "model": "scryhat_equipment:block/table_3_white",
+      "y": 180
+    },
+    "candle_color=white,candles=3,facing=west": {
+      "model": "scryhat_equipment:block/table_3_white",
+      "y": 270
+    },
+    "candle_color=orange,candles=3,facing=north": {
+      "model": "scryhat_equipment:block/table_3_orange",
+      "y": 0
+    },
+    "candle_color=orange,candles=3,facing=east": {
+      "model": "scryhat_equipment:block/table_3_orange",
+      "y": 90
+    },
+    "candle_color=orange,candles=3,facing=south": {
+      "model": "scryhat_equipment:block/table_3_orange",
+      "y": 180
+    },
+    "candle_color=orange,candles=3,facing=west": {
+      "model": "scryhat_equipment:block/table_3_orange",
+      "y": 270
+    },
+    "candle_color=magenta,candles=3,facing=north": {
+      "model": "scryhat_equipment:block/table_3_magenta",
+      "y": 0
+    },
+    "candle_color=magenta,candles=3,facing=east": {
+      "model": "scryhat_equipment:block/table_3_magenta",
+      "y": 90
+    },
+    "candle_color=magenta,candles=3,facing=south": {
+      "model": "scryhat_equipment:block/table_3_magenta",
+      "y": 180
+    },
+    "candle_color=magenta,candles=3,facing=west": {
+      "model": "scryhat_equipment:block/table_3_magenta",
+      "y": 270
+    },
+    "candle_color=light_blue,candles=3,facing=north": {
+      "model": "scryhat_equipment:block/table_3_light_blue",
+      "y": 0
+    },
+    "candle_color=light_blue,candles=3,facing=east": {
+      "model": "scryhat_equipment:block/table_3_light_blue",
+      "y": 90
+    },
+    "candle_color=light_blue,candles=3,facing=south": {
+      "model": "scryhat_equipment:block/table_3_light_blue",
+      "y": 180
+    },
+    "candle_color=light_blue,candles=3,facing=west": {
+      "model": "scryhat_equipment:block/table_3_light_blue",
+      "y": 270
+    },
+    "candle_color=yellow,candles=3,facing=north": {
+      "model": "scryhat_equipment:block/table_3_yellow",
+      "y": 0
+    },
+    "candle_color=yellow,candles=3,facing=east": {
+      "model": "scryhat_equipment:block/table_3_yellow",
+      "y": 90
+    },
+    "candle_color=yellow,candles=3,facing=south": {
+      "model": "scryhat_equipment:block/table_3_yellow",
+      "y": 180
+    },
+    "candle_color=yellow,candles=3,facing=west": {
+      "model": "scryhat_equipment:block/table_3_yellow",
+      "y": 270
+    },
+    "candle_color=lime,candles=3,facing=north": {
+      "model": "scryhat_equipment:block/table_3_lime",
+      "y": 0
+    },
+    "candle_color=lime,candles=3,facing=east": {
+      "model": "scryhat_equipment:block/table_3_lime",
+      "y": 90
+    },
+    "candle_color=lime,candles=3,facing=south": {
+      "model": "scryhat_equipment:block/table_3_lime",
+      "y": 180
+    },
+    "candle_color=lime,candles=3,facing=west": {
+      "model": "scryhat_equipment:block/table_3_lime",
+      "y": 270
+    },
+    "candle_color=pink,candles=3,facing=north": {
+      "model": "scryhat_equipment:block/table_3_pink",
+      "y": 0
+    },
+    "candle_color=pink,candles=3,facing=east": {
+      "model": "scryhat_equipment:block/table_3_pink",
+      "y": 90
+    },
+    "candle_color=pink,candles=3,facing=south": {
+      "model": "scryhat_equipment:block/table_3_pink",
+      "y": 180
+    },
+    "candle_color=pink,candles=3,facing=west": {
+      "model": "scryhat_equipment:block/table_3_pink",
+      "y": 270
+    },
+    "candle_color=gray,candles=3,facing=north": {
+      "model": "scryhat_equipment:block/table_3_gray",
+      "y": 0
+    },
+    "candle_color=gray,candles=3,facing=east": {
+      "model": "scryhat_equipment:block/table_3_gray",
+      "y": 90
+    },
+    "candle_color=gray,candles=3,facing=south": {
+      "model": "scryhat_equipment:block/table_3_gray",
+      "y": 180
+    },
+    "candle_color=gray,candles=3,facing=west": {
+      "model": "scryhat_equipment:block/table_3_gray",
+      "y": 270
+    },
+    "candle_color=light_gray,candles=3,facing=north": {
+      "model": "scryhat_equipment:block/table_3_light_gray",
+      "y": 0
+    },
+    "candle_color=light_gray,candles=3,facing=east": {
+      "model": "scryhat_equipment:block/table_3_light_gray",
+      "y": 90
+    },
+    "candle_color=light_gray,candles=3,facing=south": {
+      "model": "scryhat_equipment:block/table_3_light_gray",
+      "y": 180
+    },
+    "candle_color=light_gray,candles=3,facing=west": {
+      "model": "scryhat_equipment:block/table_3_light_gray",
+      "y": 270
+    },
+    "candle_color=cyan,candles=3,facing=north": {
+      "model": "scryhat_equipment:block/table_3_cyan",
+      "y": 0
+    },
+    "candle_color=cyan,candles=3,facing=east": {
+      "model": "scryhat_equipment:block/table_3_cyan",
+      "y": 90
+    },
+    "candle_color=cyan,candles=3,facing=south": {
+      "model": "scryhat_equipment:block/table_3_cyan",
+      "y": 180
+    },
+    "candle_color=cyan,candles=3,facing=west": {
+      "model": "scryhat_equipment:block/table_3_cyan",
+      "y": 270
+    },
+    "candle_color=purple,candles=3,facing=north": {
+      "model": "scryhat_equipment:block/table_3_purple",
+      "y": 0
+    },
+    "candle_color=purple,candles=3,facing=east": {
+      "model": "scryhat_equipment:block/table_3_purple",
+      "y": 90
+    },
+    "candle_color=purple,candles=3,facing=south": {
+      "model": "scryhat_equipment:block/table_3_purple",
+      "y": 180
+    },
+    "candle_color=purple,candles=3,facing=west": {
+      "model": "scryhat_equipment:block/table_3_purple",
+      "y": 270
+    },
+    "candle_color=blue,candles=3,facing=north": {
+      "model": "scryhat_equipment:block/table_3_blue",
+      "y": 0
+    },
+    "candle_color=blue,candles=3,facing=east": {
+      "model": "scryhat_equipment:block/table_3_blue",
+      "y": 90
+    },
+    "candle_color=blue,candles=3,facing=south": {
+      "model": "scryhat_equipment:block/table_3_blue",
+      "y": 180
+    },
+    "candle_color=blue,candles=3,facing=west": {
+      "model": "scryhat_equipment:block/table_3_blue",
+      "y": 270
+    },
+    "candle_color=brown,candles=3,facing=north": {
+      "model": "scryhat_equipment:block/table_3_brown",
+      "y": 0
+    },
+    "candle_color=brown,candles=3,facing=east": {
+      "model": "scryhat_equipment:block/table_3_brown",
+      "y": 90
+    },
+    "candle_color=brown,candles=3,facing=south": {
+      "model": "scryhat_equipment:block/table_3_brown",
+      "y": 180
+    },
+    "candle_color=brown,candles=3,facing=west": {
+      "model": "scryhat_equipment:block/table_3_brown",
+      "y": 270
+    },
+    "candle_color=green,candles=3,facing=north": {
+      "model": "scryhat_equipment:block/table_3_green",
+      "y": 0
+    },
+    "candle_color=green,candles=3,facing=east": {
+      "model": "scryhat_equipment:block/table_3_green",
+      "y": 90
+    },
+    "candle_color=green,candles=3,facing=south": {
+      "model": "scryhat_equipment:block/table_3_green",
+      "y": 180
+    },
+    "candle_color=green,candles=3,facing=west": {
+      "model": "scryhat_equipment:block/table_3_green",
+      "y": 270
+    },
+    "candle_color=red,candles=3,facing=north": {
+      "model": "scryhat_equipment:block/table_3_red",
+      "y": 0
+    },
+    "candle_color=red,candles=3,facing=east": {
+      "model": "scryhat_equipment:block/table_3_red",
+      "y": 90
+    },
+    "candle_color=red,candles=3,facing=south": {
+      "model": "scryhat_equipment:block/table_3_red",
+      "y": 180
+    },
+    "candle_color=red,candles=3,facing=west": {
+      "model": "scryhat_equipment:block/table_3_red",
+      "y": 270
+    },
+    "candle_color=black,candles=3,facing=north": {
+      "model": "scryhat_equipment:block/table_3_black",
+      "y": 0
+    },
+    "candle_color=black,candles=3,facing=east": {
+      "model": "scryhat_equipment:block/table_3_black",
+      "y": 90
+    },
+    "candle_color=black,candles=3,facing=south": {
+      "model": "scryhat_equipment:block/table_3_black",
+      "y": 180
+    },
+    "candle_color=black,candles=3,facing=west": {
+      "model": "scryhat_equipment:block/table_3_black",
+      "y": 270
+    },
+    "candle_color=plain,candles=4,facing=north": {
+      "model": "scryhat_equipment:block/table_4_plain",
+      "y": 0
+    },
+    "candle_color=plain,candles=4,facing=east": {
+      "model": "scryhat_equipment:block/table_4_plain",
+      "y": 90
+    },
+    "candle_color=plain,candles=4,facing=south": {
+      "model": "scryhat_equipment:block/table_4_plain",
+      "y": 180
+    },
+    "candle_color=plain,candles=4,facing=west": {
+      "model": "scryhat_equipment:block/table_4_plain",
+      "y": 270
+    },
+    "candle_color=white,candles=4,facing=north": {
+      "model": "scryhat_equipment:block/table_4_white",
+      "y": 0
+    },
+    "candle_color=white,candles=4,facing=east": {
+      "model": "scryhat_equipment:block/table_4_white",
+      "y": 90
+    },
+    "candle_color=white,candles=4,facing=south": {
+      "model": "scryhat_equipment:block/table_4_white",
+      "y": 180
+    },
+    "candle_color=white,candles=4,facing=west": {
+      "model": "scryhat_equipment:block/table_4_white",
+      "y": 270
+    },
+    "candle_color=orange,candles=4,facing=north": {
+      "model": "scryhat_equipment:block/table_4_orange",
+      "y": 0
+    },
+    "candle_color=orange,candles=4,facing=east": {
+      "model": "scryhat_equipment:block/table_4_orange",
+      "y": 90
+    },
+    "candle_color=orange,candles=4,facing=south": {
+      "model": "scryhat_equipment:block/table_4_orange",
+      "y": 180
+    },
+    "candle_color=orange,candles=4,facing=west": {
+      "model": "scryhat_equipment:block/table_4_orange",
+      "y": 270
+    },
+    "candle_color=magenta,candles=4,facing=north": {
+      "model": "scryhat_equipment:block/table_4_magenta",
+      "y": 0
+    },
+    "candle_color=magenta,candles=4,facing=east": {
+      "model": "scryhat_equipment:block/table_4_magenta",
+      "y": 90
+    },
+    "candle_color=magenta,candles=4,facing=south": {
+      "model": "scryhat_equipment:block/table_4_magenta",
+      "y": 180
+    },
+    "candle_color=magenta,candles=4,facing=west": {
+      "model": "scryhat_equipment:block/table_4_magenta",
+      "y": 270
+    },
+    "candle_color=light_blue,candles=4,facing=north": {
+      "model": "scryhat_equipment:block/table_4_light_blue",
+      "y": 0
+    },
+    "candle_color=light_blue,candles=4,facing=east": {
+      "model": "scryhat_equipment:block/table_4_light_blue",
+      "y": 90
+    },
+    "candle_color=light_blue,candles=4,facing=south": {
+      "model": "scryhat_equipment:block/table_4_light_blue",
+      "y": 180
+    },
+    "candle_color=light_blue,candles=4,facing=west": {
+      "model": "scryhat_equipment:block/table_4_light_blue",
+      "y": 270
+    },
+    "candle_color=yellow,candles=4,facing=north": {
+      "model": "scryhat_equipment:block/table_4_yellow",
+      "y": 0
+    },
+    "candle_color=yellow,candles=4,facing=east": {
+      "model": "scryhat_equipment:block/table_4_yellow",
+      "y": 90
+    },
+    "candle_color=yellow,candles=4,facing=south": {
+      "model": "scryhat_equipment:block/table_4_yellow",
+      "y": 180
+    },
+    "candle_color=yellow,candles=4,facing=west": {
+      "model": "scryhat_equipment:block/table_4_yellow",
+      "y": 270
+    },
+    "candle_color=lime,candles=4,facing=north": {
+      "model": "scryhat_equipment:block/table_4_lime",
+      "y": 0
+    },
+    "candle_color=lime,candles=4,facing=east": {
+      "model": "scryhat_equipment:block/table_4_lime",
+      "y": 90
+    },
+    "candle_color=lime,candles=4,facing=south": {
+      "model": "scryhat_equipment:block/table_4_lime",
+      "y": 180
+    },
+    "candle_color=lime,candles=4,facing=west": {
+      "model": "scryhat_equipment:block/table_4_lime",
+      "y": 270
+    },
+    "candle_color=pink,candles=4,facing=north": {
+      "model": "scryhat_equipment:block/table_4_pink",
+      "y": 0
+    },
+    "candle_color=pink,candles=4,facing=east": {
+      "model": "scryhat_equipment:block/table_4_pink",
+      "y": 90
+    },
+    "candle_color=pink,candles=4,facing=south": {
+      "model": "scryhat_equipment:block/table_4_pink",
+      "y": 180
+    },
+    "candle_color=pink,candles=4,facing=west": {
+      "model": "scryhat_equipment:block/table_4_pink",
+      "y": 270
+    },
+    "candle_color=gray,candles=4,facing=north": {
+      "model": "scryhat_equipment:block/table_4_gray",
+      "y": 0
+    },
+    "candle_color=gray,candles=4,facing=east": {
+      "model": "scryhat_equipment:block/table_4_gray",
+      "y": 90
+    },
+    "candle_color=gray,candles=4,facing=south": {
+      "model": "scryhat_equipment:block/table_4_gray",
+      "y": 180
+    },
+    "candle_color=gray,candles=4,facing=west": {
+      "model": "scryhat_equipment:block/table_4_gray",
+      "y": 270
+    },
+    "candle_color=light_gray,candles=4,facing=north": {
+      "model": "scryhat_equipment:block/table_4_light_gray",
+      "y": 0
+    },
+    "candle_color=light_gray,candles=4,facing=east": {
+      "model": "scryhat_equipment:block/table_4_light_gray",
+      "y": 90
+    },
+    "candle_color=light_gray,candles=4,facing=south": {
+      "model": "scryhat_equipment:block/table_4_light_gray",
+      "y": 180
+    },
+    "candle_color=light_gray,candles=4,facing=west": {
+      "model": "scryhat_equipment:block/table_4_light_gray",
+      "y": 270
+    },
+    "candle_color=cyan,candles=4,facing=north": {
+      "model": "scryhat_equipment:block/table_4_cyan",
+      "y": 0
+    },
+    "candle_color=cyan,candles=4,facing=east": {
+      "model": "scryhat_equipment:block/table_4_cyan",
+      "y": 90
+    },
+    "candle_color=cyan,candles=4,facing=south": {
+      "model": "scryhat_equipment:block/table_4_cyan",
+      "y": 180
+    },
+    "candle_color=cyan,candles=4,facing=west": {
+      "model": "scryhat_equipment:block/table_4_cyan",
+      "y": 270
+    },
+    "candle_color=purple,candles=4,facing=north": {
+      "model": "scryhat_equipment:block/table_4_purple",
+      "y": 0
+    },
+    "candle_color=purple,candles=4,facing=east": {
+      "model": "scryhat_equipment:block/table_4_purple",
+      "y": 90
+    },
+    "candle_color=purple,candles=4,facing=south": {
+      "model": "scryhat_equipment:block/table_4_purple",
+      "y": 180
+    },
+    "candle_color=purple,candles=4,facing=west": {
+      "model": "scryhat_equipment:block/table_4_purple",
+      "y": 270
+    },
+    "candle_color=blue,candles=4,facing=north": {
+      "model": "scryhat_equipment:block/table_4_blue",
+      "y": 0
+    },
+    "candle_color=blue,candles=4,facing=east": {
+      "model": "scryhat_equipment:block/table_4_blue",
+      "y": 90
+    },
+    "candle_color=blue,candles=4,facing=south": {
+      "model": "scryhat_equipment:block/table_4_blue",
+      "y": 180
+    },
+    "candle_color=blue,candles=4,facing=west": {
+      "model": "scryhat_equipment:block/table_4_blue",
+      "y": 270
+    },
+    "candle_color=brown,candles=4,facing=north": {
+      "model": "scryhat_equipment:block/table_4_brown",
+      "y": 0
+    },
+    "candle_color=brown,candles=4,facing=east": {
+      "model": "scryhat_equipment:block/table_4_brown",
+      "y": 90
+    },
+    "candle_color=brown,candles=4,facing=south": {
+      "model": "scryhat_equipment:block/table_4_brown",
+      "y": 180
+    },
+    "candle_color=brown,candles=4,facing=west": {
+      "model": "scryhat_equipment:block/table_4_brown",
+      "y": 270
+    },
+    "candle_color=green,candles=4,facing=north": {
+      "model": "scryhat_equipment:block/table_4_green",
+      "y": 0
+    },
+    "candle_color=green,candles=4,facing=east": {
+      "model": "scryhat_equipment:block/table_4_green",
+      "y": 90
+    },
+    "candle_color=green,candles=4,facing=south": {
+      "model": "scryhat_equipment:block/table_4_green",
+      "y": 180
+    },
+    "candle_color=green,candles=4,facing=west": {
+      "model": "scryhat_equipment:block/table_4_green",
+      "y": 270
+    },
+    "candle_color=red,candles=4,facing=north": {
+      "model": "scryhat_equipment:block/table_4_red",
+      "y": 0
+    },
+    "candle_color=red,candles=4,facing=east": {
+      "model": "scryhat_equipment:block/table_4_red",
+      "y": 90
+    },
+    "candle_color=red,candles=4,facing=south": {
+      "model": "scryhat_equipment:block/table_4_red",
+      "y": 180
+    },
+    "candle_color=red,candles=4,facing=west": {
+      "model": "scryhat_equipment:block/table_4_red",
+      "y": 270
+    },
+    "candle_color=black,candles=4,facing=north": {
+      "model": "scryhat_equipment:block/table_4_black",
+      "y": 0
+    },
+    "candle_color=black,candles=4,facing=east": {
+      "model": "scryhat_equipment:block/table_4_black",
+      "y": 90
+    },
+    "candle_color=black,candles=4,facing=south": {
+      "model": "scryhat_equipment:block/table_4_black",
+      "y": 180
+    },
+    "candle_color=black,candles=4,facing=west": {
+      "model": "scryhat_equipment:block/table_4_black",
+      "y": 270
+    }
+  }
+}

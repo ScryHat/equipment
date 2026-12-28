@@ -4,10 +4,13 @@
   "version": "${version}",
   "name": "ScryHat Equipment",
   "entrypoints": {
-    "main": ["com.scryhat.equipment.EquipmentFabric"]
+    "main": ["com.scryhat.equipment.EquipmentFabric"],
+    "client": ["com.scryhat.equipment.EquipmentFabricClient"]
   },
+  "mixins": ["scryhat_equipment.mixins.json"],
   "depends": {
     "fabricloader": ">=0.20.1",
+    "fabric-api": "*",
     "minecraft": "26.2",
     "java": ">=25"
   }

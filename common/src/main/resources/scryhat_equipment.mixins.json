@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "package": "com.scryhat.equipment.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": ["EquipmentSmithingMixin", "GildedAnvilMixin", "GildedEnchantingMixin", "GildedRepairMixin", "GildedGrindstoneMixin"],
+  "client": ["EquipmentTooltipMixin"],
+  "injectors": {"defaultRequire": 1}
+}

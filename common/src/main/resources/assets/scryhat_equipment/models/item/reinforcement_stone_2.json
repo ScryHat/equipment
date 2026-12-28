@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "scryhat_equipment:item/reinforcement_stone_2"
+  }
+}
