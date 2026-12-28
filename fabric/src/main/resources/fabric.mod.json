@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "scryhat_equipment",
+  "version": "${version}",
+  "name": "ScryHat Equipment",
+  "entrypoints": {
+    "main": ["com.scryhat.equipment.EquipmentFabric"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.2",
+    "java": ">=25"
+  }
+}

@@ -1,0 +1,19 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="scryhat_equipment"
+version="${version}"
+displayName="ScryHat Equipment"
+description="Minecraft mod for gear and equipment."
+
+[[dependencies.scryhat_equipment]]
+modId="neoforge"
+type="required"
+versionRange="[26.2.0.95,26.3)"
+
+[[dependencies.scryhat_equipment]]
+modId="minecraft"
+type="required"
+versionRange="[26.2]"
