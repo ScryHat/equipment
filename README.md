@@ -14,6 +14,19 @@ and optional providers absent. The optional test expects an enabled Luck binding
 and a nonempty salvage table. Art is checked in; to regenerate, run
 `python3 tools/generate_assets.py` with Pillow installed.
 
+## Releases
+
+Equipment is unreleased. Non-main branch pushes, tags and pull requests run read-only
+checks. A push to `main` runs the same Java 25 Fabric and NeoForge builds and
+tests before calling the pinned ScryHat release and catalog workflow.
+
+Merge the shared catalog support first. Only a new release intent in root
+`release.json` requests publication. Leave it absent for ordinary development.
+For an approved release, provide exactly `version`, `channel` and a plain-text
+`changelog`. Use `x.y.z-beta.N` with `beta` or `x.y.z` with `stable`. Update the
+subprojects version in `build.gradle` in the same change: the pipeline does not
+inject a version. Both built JAR descriptors must match `version` exactly.
+
 ## Try it
 
 `/equipment` inspects the held item and active bonuses. Operators can use
